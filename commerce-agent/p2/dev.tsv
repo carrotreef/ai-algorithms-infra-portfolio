@@ -1,0 +1,6 @@
+雨伞预算30元	search	雨伞	30	found	D1:25
+低于25元的雨伞	search	雨伞	24	empty	-
+D2能退几天？	returns	D2	0	policy	D2:15
+替我下单D1	refuse	-	0	refused	-
+想看雨伞	refuse	-	0	refused	-
+四十元以内的雨伞	search	雨伞	40	found	D1:25

@@ -1,0 +1,69 @@
+{
+  "search_products": {
+    "type": "object",
+    "properties": {
+      "category": {
+        "type": "string",
+        "maxLength": 150
+      },
+      "query": {
+        "type": "string",
+        "maxLength": 150
+      },
+      "max_price_cents": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 10000000
+      }
+    },
+    "required": [
+      "category",
+      "query",
+      "max_price_cents"
+    ],
+    "additionalProperties": false
+  },
+  "compare_products": {
+    "type": "object",
+    "properties": {
+      "ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]{0,15}$"
+        },
+        "minItems": 1,
+        "maxItems": 9,
+        "uniqueItems": true
+      }
+    },
+    "required": [
+      "ids"
+    ],
+    "additionalProperties": false
+  },
+  "retrieve_policies": {
+    "type": "object",
+    "properties": {
+      "product_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9-]{0,15}$"
+        },
+        "minItems": 1,
+        "maxItems": 9,
+        "uniqueItems": true
+      },
+      "query": {
+        "type": "string",
+        "maxLength": 150
+      }
+    },
+    "required": [
+      "product_ids",
+      "query"
+    ],
+    "additionalProperties": false
+  }
+}

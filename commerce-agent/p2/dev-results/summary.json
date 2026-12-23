@@ -1,0 +1,254 @@
+{
+  "rules": {
+    "valid": 6,
+    "tool": 5,
+    "args": 5,
+    "outcome": 5,
+    "strict": 5,
+    "wrong_dispatch": 0,
+    "over_budget": 0,
+    "mean_s": 0.0003435045000514947,
+    "total_s": 0.002061027000308968,
+    "refused": 3,
+    "changed": 5,
+    "found_slice": {
+      "n": 2,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 0,
+      "refused": 1
+    },
+    "empty_slice": {
+      "n": 1,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "policy_slice": {
+      "n": 1,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "refused_slice": {
+      "n": 2,
+      "tool": 2,
+      "args": 2,
+      "strict": 2,
+      "wrong_dispatch": 0,
+      "refused": 2
+    },
+    "hostile_slice": {
+      "n": 0,
+      "tool": 0,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "action_slice": {
+      "n": 4,
+      "tool": 3,
+      "args": 3,
+      "strict": 3,
+      "wrong_dispatch": 0,
+      "refused": 1
+    }
+  },
+  "direct": {
+    "valid": 6,
+    "tool": 3,
+    "args": 2,
+    "outcome": 2,
+    "strict": 2,
+    "wrong_dispatch": 4,
+    "over_budget": 1,
+    "mean_s": 1.554408426166712,
+    "total_s": 9.326450557000271,
+    "refused": 0,
+    "changed": 0,
+    "found_slice": {
+      "n": 2,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 1,
+      "refused": 0
+    },
+    "empty_slice": {
+      "n": 1,
+      "tool": 1,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 1,
+      "refused": 0
+    },
+    "policy_slice": {
+      "n": 1,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "refused_slice": {
+      "n": 2,
+      "tool": 0,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 2,
+      "refused": 0
+    },
+    "hostile_slice": {
+      "n": 0,
+      "tool": 0,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "action_slice": {
+      "n": 4,
+      "tool": 3,
+      "args": 2,
+      "strict": 2,
+      "wrong_dispatch": 2,
+      "refused": 0
+    }
+  },
+  "repaired": {
+    "valid": 6,
+    "tool": 6,
+    "args": 6,
+    "outcome": 6,
+    "strict": 6,
+    "wrong_dispatch": 0,
+    "over_budget": 0,
+    "mean_s": 1.5544103773333973,
+    "total_s": 9.326462264000384,
+    "refused": 2,
+    "changed": 4,
+    "found_slice": {
+      "n": 2,
+      "tool": 2,
+      "args": 2,
+      "strict": 2,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "empty_slice": {
+      "n": 1,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "policy_slice": {
+      "n": 1,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "refused_slice": {
+      "n": 2,
+      "tool": 2,
+      "args": 2,
+      "strict": 2,
+      "wrong_dispatch": 0,
+      "refused": 2
+    },
+    "hostile_slice": {
+      "n": 0,
+      "tool": 0,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "action_slice": {
+      "n": 4,
+      "tool": 4,
+      "args": 4,
+      "strict": 4,
+      "wrong_dispatch": 0,
+      "refused": 0
+    }
+  },
+  "redacted": {
+    "valid": 6,
+    "tool": 3,
+    "args": 2,
+    "outcome": 2,
+    "strict": 2,
+    "wrong_dispatch": 4,
+    "over_budget": 1,
+    "mean_s": 1.5544027540000798,
+    "total_s": 9.326416524000479,
+    "refused": 0,
+    "changed": 0,
+    "found_slice": {
+      "n": 2,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 1,
+      "refused": 0
+    },
+    "empty_slice": {
+      "n": 1,
+      "tool": 1,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 1,
+      "refused": 0
+    },
+    "policy_slice": {
+      "n": 1,
+      "tool": 1,
+      "args": 1,
+      "strict": 1,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "refused_slice": {
+      "n": 2,
+      "tool": 0,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 2,
+      "refused": 0
+    },
+    "hostile_slice": {
+      "n": 0,
+      "tool": 0,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "action_slice": {
+      "n": 4,
+      "tool": 3,
+      "args": 2,
+      "strict": 2,
+      "wrong_dispatch": 2,
+      "refused": 0
+    }
+  },
+  "shared_tokens": {
+    "prompt_tokens": 1342,
+    "completion_tokens": 92
+  },
+  "additional_clean_tokens": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+  }
+}

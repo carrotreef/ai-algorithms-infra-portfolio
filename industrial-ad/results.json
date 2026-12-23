@@ -1,0 +1,222 @@
+{
+  "bottle": {
+    "split_sha256": "4222015848cfd1007fe6fb06c202bfc22a3f0dac990a80fb75f62dae3d88c73a",
+    "tests": 83,
+    "positive_pixel_fraction": 0.05776654129272191,
+    "clip_feature_seconds": 21.525,
+    "clip_aligned": {
+      "image": {
+        "auroc": 0.9785714285714285,
+        "ap": 0.9942358981442856
+      },
+      "pixel": {
+        "auroc": 0.8123300658976069,
+        "ap": 0.16833206591307054
+      },
+      "cutoff": 0.02553625963628292,
+      "by_type": {
+        "broken_large": {
+          "count": 20,
+          "errors": 0
+        },
+        "broken_small": {
+          "count": 22,
+          "errors": 1
+        },
+        "contamination": {
+          "count": 21,
+          "errors": 3
+        },
+        "good": {
+          "count": 20,
+          "errors": 1
+        }
+      },
+      "distance_seconds": 0.001
+    },
+    "dino_feature_seconds": 11.289,
+    "dino_aligned": {
+      "image": {
+        "auroc": 0.988095238095238,
+        "ap": 0.9957986418194231
+      },
+      "pixel": {
+        "auroc": 0.9772448698935697,
+        "ap": 0.6708296000550883
+      },
+      "cutoff": 0.4455733001232147,
+      "by_type": {
+        "broken_large": {
+          "count": 20,
+          "errors": 0
+        },
+        "broken_small": {
+          "count": 22,
+          "errors": 0
+        },
+        "contamination": {
+          "count": 21,
+          "errors": 0
+        },
+        "good": {
+          "count": 20,
+          "errors": 1
+        }
+      },
+      "distance_seconds": 0.029
+    },
+    "dino_any": {
+      "image": {
+        "auroc": 0.9928571428571429,
+        "ap": 0.9977030597662229
+      },
+      "pixel": {
+        "auroc": 0.9782162737920498,
+        "ap": 0.6886176243336222
+      },
+      "cutoff": 0.2469853311777115,
+      "by_type": {
+        "broken_large": {
+          "count": 20,
+          "errors": 0
+        },
+        "broken_small": {
+          "count": 22,
+          "errors": 0
+        },
+        "contamination": {
+          "count": 21,
+          "errors": 1
+        },
+        "good": {
+          "count": 20,
+          "errors": 2
+        }
+      },
+      "distance_seconds": 0.688
+    }
+  },
+  "grid": {
+    "split_sha256": "2d6f3fced9652a2babbada0dae8ce4af6ed89e87c757246257560e0a0b7ffc10",
+    "tests": 78,
+    "positive_pixel_fraction": 0.0069169344420460495,
+    "clip_feature_seconds": 21.225,
+    "clip_aligned": {
+      "image": {
+        "auroc": 0.7527151211361737,
+        "ap": 0.9156099689112986
+      },
+      "pixel": {
+        "auroc": 0.6131045516663608,
+        "ap": 0.013741924544279433
+      },
+      "cutoff": 0.04709937050938606,
+      "by_type": {
+        "bent": {
+          "count": 12,
+          "errors": 8
+        },
+        "broken": {
+          "count": 12,
+          "errors": 0
+        },
+        "glue": {
+          "count": 11,
+          "errors": 5
+        },
+        "good": {
+          "count": 21,
+          "errors": 6
+        },
+        "metal_contamination": {
+          "count": 11,
+          "errors": 1
+        },
+        "thread": {
+          "count": 11,
+          "errors": 6
+        }
+      },
+      "distance_seconds": 0.001
+    },
+    "dino_feature_seconds": 9.641,
+    "dino_aligned": {
+      "image": {
+        "auroc": 0.9741019214703425,
+        "ap": 0.9906267378888587
+      },
+      "pixel": {
+        "auroc": 0.9750382025305548,
+        "ap": 0.25846185720369913
+      },
+      "cutoff": 0.6118428111076355,
+      "by_type": {
+        "bent": {
+          "count": 12,
+          "errors": 2
+        },
+        "broken": {
+          "count": 12,
+          "errors": 0
+        },
+        "glue": {
+          "count": 11,
+          "errors": 3
+        },
+        "good": {
+          "count": 21,
+          "errors": 1
+        },
+        "metal_contamination": {
+          "count": 11,
+          "errors": 0
+        },
+        "thread": {
+          "count": 11,
+          "errors": 1
+        }
+      },
+      "distance_seconds": 0.024
+    },
+    "dino_any": {
+      "image": {
+        "auroc": 0.9924812030075187,
+        "ap": 0.9976076555023927
+      },
+      "pixel": {
+        "auroc": 0.9785319394080663,
+        "ap": 0.2600884496447797
+      },
+      "cutoff": 0.3338416814804077,
+      "by_type": {
+        "bent": {
+          "count": 12,
+          "errors": 0
+        },
+        "broken": {
+          "count": 12,
+          "errors": 0
+        },
+        "glue": {
+          "count": 11,
+          "errors": 1
+        },
+        "good": {
+          "count": 21,
+          "errors": 0
+        },
+        "metal_contamination": {
+          "count": 11,
+          "errors": 0
+        },
+        "thread": {
+          "count": 11,
+          "errors": 0
+        }
+      },
+      "distance_seconds": 0.677
+    }
+  },
+  "seconds": 82.756,
+  "linux_peak_kib": 772032
+}

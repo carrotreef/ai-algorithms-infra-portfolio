@@ -1,0 +1,131 @@
+{
+  "dataset": "hand-authored synthetic catalog, deterministic state machine; not model evaluation",
+  "task_count": 10,
+  "exact_task_pass": 10,
+  "budget_checks_pass": 10,
+  "citation_checks_pass": 10,
+  "cases": [
+    {
+      "case": "wireless_under_70",
+      "expected": [
+        "A1",
+        "A3"
+      ],
+      "actual": [
+        "A1",
+        "A3"
+      ],
+      "status": "ok",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "exact_price",
+      "expected": [
+        "A1"
+      ],
+      "actual": [
+        "A1"
+      ],
+      "status": "ok",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "noise_cancelling",
+      "expected": [
+        "A3",
+        "A2"
+      ],
+      "actual": [
+        "A3",
+        "A2"
+      ],
+      "status": "ok",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "exclude_out_of_stock",
+      "expected": [],
+      "actual": [],
+      "status": "no_match",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "keyboard",
+      "expected": [
+        "B1",
+        "B3"
+      ],
+      "actual": [
+        "B1",
+        "B3"
+      ],
+      "status": "ok",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "wireless_keyboard",
+      "expected": [
+        "B3"
+      ],
+      "actual": [
+        "B3"
+      ],
+      "status": "ok",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "monitor",
+      "expected": [
+        "C2",
+        "C1"
+      ],
+      "actual": [
+        "C2",
+        "C1"
+      ],
+      "status": "ok",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "monitor_insufficient",
+      "expected": [],
+      "actual": [],
+      "status": "no_match",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "unknown_category",
+      "expected": [],
+      "actual": [],
+      "status": "no_match",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    },
+    {
+      "case": "no_keyword_match",
+      "expected": [],
+      "actual": [],
+      "status": "no_match",
+      "match": true,
+      "budget_ok": true,
+      "citations_linked": true
+    }
+  ]
+}

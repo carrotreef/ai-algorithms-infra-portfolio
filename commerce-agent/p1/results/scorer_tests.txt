@@ -1,0 +1,10 @@
+test_exact_call (__main__.EvalTests.test_exact_call) ... ok
+test_format_failure (__main__.EvalTests.test_format_failure) ... ok
+test_frozen_matrix (__main__.EvalTests.test_frozen_matrix) ... ok
+test_violation_is_execution_only_raw (__main__.EvalTests.test_violation_is_execution_only_raw) ... ok
+test_wrong_tool (__main__.EvalTests.test_wrong_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.060s
+
+OK

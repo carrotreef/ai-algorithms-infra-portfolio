@@ -1,0 +1,82 @@
+{
+  "source_manifest": "results/benchmark.json",
+  "seed": 91,
+  "k": 3,
+  "per_class": {
+    "5": {
+      "class": "sandal",
+      "image_pixel_knn": {
+        "auroc": 0.725,
+        "ap": 0.663020580690977
+      },
+      "pixel_template_abs_residual": {
+        "auroc": 0.8496292985131527,
+        "ap": 0.33397897612037586
+      }
+    },
+    "6": {
+      "class": "shirt",
+      "image_pixel_knn": {
+        "auroc": 0.6425000000000001,
+        "ap": 0.6664968555409733
+      },
+      "pixel_template_abs_residual": {
+        "auroc": 0.7842481493161844,
+        "ap": 0.16924493524613612
+      }
+    },
+    "7": {
+      "class": "sneaker",
+      "image_pixel_knn": {
+        "auroc": 0.8375,
+        "ap": 0.8098463314907823
+      },
+      "pixel_template_abs_residual": {
+        "auroc": 0.9157904768734719,
+        "ap": 0.4324123483270185
+      }
+    },
+    "8": {
+      "class": "bag",
+      "image_pixel_knn": {
+        "auroc": 0.6900000000000001,
+        "ap": 0.6904758092526635
+      },
+      "pixel_template_abs_residual": {
+        "auroc": 0.8002177409668588,
+        "ap": 0.14634951399920113
+      }
+    },
+    "9": {
+      "class": "ankle boot",
+      "image_pixel_knn": {
+        "auroc": 0.6575,
+        "ap": 0.6321461553686224
+      },
+      "pixel_template_abs_residual": {
+        "auroc": 0.8472393641341008,
+        "ap": 0.1589653800852901
+      }
+    }
+  },
+  "macro": {
+    "image_pixel_knn": {
+      "auroc": 0.7105,
+      "ap": 0.6923971464688037
+    },
+    "pixel_template_abs_residual": {
+      "auroc": 0.8394250059607538,
+      "ap": 0.24819023075560437
+    }
+  },
+  "pooled": {
+    "image_pixel_knn": {
+      "auroc": 0.6397,
+      "ap": 0.6100759920136065
+    },
+    "pixel_template_abs_residual": {
+      "auroc": 0.8414072358954038,
+      "ap": 0.2215606620591127
+    }
+  }
+}

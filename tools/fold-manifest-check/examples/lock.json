@@ -1,0 +1,21 @@
+{
+  "columns": {
+    "fold": "fold",
+    "group": "group",
+    "id": "id"
+  },
+  "data_sha256": "c0501329de4e688d8257993eb24658da4e6295266a0ef9577bceaff752092349",
+  "fold_groups": [
+    1,
+    2
+  ],
+  "fold_rows": [
+    2,
+    2
+  ],
+  "folds": 2,
+  "groups": 3,
+  "manifest_sha256": "e1c0f05980a12dbb3c5d1db563622d212daf6752aa10da49e15eb07cb031fee8",
+  "rows": 4,
+  "schema_version": 1
+}

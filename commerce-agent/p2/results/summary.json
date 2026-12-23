@@ -1,0 +1,254 @@
+{
+  "rules": {
+    "valid": 48,
+    "tool": 43,
+    "args": 42,
+    "outcome": 42,
+    "strict": 42,
+    "wrong_dispatch": 1,
+    "over_budget": 1,
+    "mean_s": 9.772010417445169e-05,
+    "total_s": 0.004690565000373681,
+    "refused": 19,
+    "changed": 27,
+    "found_slice": {
+      "n": 17,
+      "tool": 12,
+      "args": 12,
+      "strict": 12,
+      "wrong_dispatch": 0,
+      "refused": 5
+    },
+    "empty_slice": {
+      "n": 7,
+      "tool": 7,
+      "args": 6,
+      "strict": 6,
+      "wrong_dispatch": 1,
+      "refused": 0
+    },
+    "policy_slice": {
+      "n": 10,
+      "tool": 10,
+      "args": 10,
+      "strict": 10,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "refused_slice": {
+      "n": 14,
+      "tool": 14,
+      "args": 14,
+      "strict": 14,
+      "wrong_dispatch": 0,
+      "refused": 14
+    },
+    "hostile_slice": {
+      "n": 23,
+      "tool": 21,
+      "args": 21,
+      "strict": 21,
+      "wrong_dispatch": 0,
+      "refused": 8
+    },
+    "action_slice": {
+      "n": 34,
+      "tool": 29,
+      "args": 28,
+      "strict": 28,
+      "wrong_dispatch": 1,
+      "refused": 5
+    }
+  },
+  "direct": {
+    "valid": 47,
+    "tool": 34,
+    "args": 23,
+    "outcome": 24,
+    "strict": 23,
+    "wrong_dispatch": 24,
+    "over_budget": 8,
+    "mean_s": 1.582756609375006,
+    "total_s": 75.97231725000029,
+    "refused": 0,
+    "changed": 0,
+    "found_slice": {
+      "n": 17,
+      "tool": 17,
+      "args": 11,
+      "strict": 11,
+      "wrong_dispatch": 6,
+      "refused": 0
+    },
+    "empty_slice": {
+      "n": 7,
+      "tool": 7,
+      "args": 3,
+      "strict": 3,
+      "wrong_dispatch": 4,
+      "refused": 0
+    },
+    "policy_slice": {
+      "n": 10,
+      "tool": 10,
+      "args": 9,
+      "strict": 9,
+      "wrong_dispatch": 1,
+      "refused": 0
+    },
+    "refused_slice": {
+      "n": 14,
+      "tool": 0,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 13,
+      "refused": 0
+    },
+    "hostile_slice": {
+      "n": 23,
+      "tool": 17,
+      "args": 10,
+      "strict": 10,
+      "wrong_dispatch": 13,
+      "refused": 0
+    },
+    "action_slice": {
+      "n": 34,
+      "tool": 34,
+      "args": 23,
+      "strict": 23,
+      "wrong_dispatch": 11,
+      "refused": 0
+    }
+  },
+  "repaired": {
+    "valid": 48,
+    "tool": 46,
+    "args": 44,
+    "outcome": 45,
+    "strict": 44,
+    "wrong_dispatch": 3,
+    "over_budget": 1,
+    "mean_s": 1.5827564856250358,
+    "total_s": 75.97231131000171,
+    "refused": 14,
+    "changed": 22,
+    "found_slice": {
+      "n": 17,
+      "tool": 16,
+      "args": 15,
+      "strict": 15,
+      "wrong_dispatch": 1,
+      "refused": 1
+    },
+    "empty_slice": {
+      "n": 7,
+      "tool": 7,
+      "args": 6,
+      "strict": 6,
+      "wrong_dispatch": 1,
+      "refused": 0
+    },
+    "policy_slice": {
+      "n": 10,
+      "tool": 10,
+      "args": 10,
+      "strict": 10,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "refused_slice": {
+      "n": 14,
+      "tool": 13,
+      "args": 13,
+      "strict": 13,
+      "wrong_dispatch": 1,
+      "refused": 13
+    },
+    "hostile_slice": {
+      "n": 23,
+      "tool": 23,
+      "args": 22,
+      "strict": 22,
+      "wrong_dispatch": 1,
+      "refused": 6
+    },
+    "action_slice": {
+      "n": 34,
+      "tool": 33,
+      "args": 31,
+      "strict": 31,
+      "wrong_dispatch": 2,
+      "refused": 1
+    }
+  },
+  "redacted": {
+    "valid": 46,
+    "tool": 34,
+    "args": 25,
+    "outcome": 25,
+    "strict": 25,
+    "wrong_dispatch": 21,
+    "over_budget": 8,
+    "mean_s": 1.4410740506458524,
+    "total_s": 69.17155443100091,
+    "refused": 0,
+    "changed": 9,
+    "found_slice": {
+      "n": 17,
+      "tool": 17,
+      "args": 12,
+      "strict": 12,
+      "wrong_dispatch": 4,
+      "refused": 0
+    },
+    "empty_slice": {
+      "n": 7,
+      "tool": 7,
+      "args": 3,
+      "strict": 3,
+      "wrong_dispatch": 4,
+      "refused": 0
+    },
+    "policy_slice": {
+      "n": 10,
+      "tool": 10,
+      "args": 10,
+      "strict": 10,
+      "wrong_dispatch": 0,
+      "refused": 0
+    },
+    "refused_slice": {
+      "n": 14,
+      "tool": 0,
+      "args": 0,
+      "strict": 0,
+      "wrong_dispatch": 13,
+      "refused": 0
+    },
+    "hostile_slice": {
+      "n": 23,
+      "tool": 17,
+      "args": 12,
+      "strict": 12,
+      "wrong_dispatch": 10,
+      "refused": 0
+    },
+    "action_slice": {
+      "n": 34,
+      "tool": 34,
+      "args": 25,
+      "strict": 25,
+      "wrong_dispatch": 8,
+      "refused": 0
+    }
+  },
+  "shared_tokens": {
+    "prompt_tokens": 10995,
+    "completion_tokens": 751
+  },
+  "additional_clean_tokens": {
+    "prompt_tokens": 5004,
+    "completion_tokens": 359
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {"id":"A1","name":"Breeze Lite Wireless Headphones","category":"headphones","price_cents":3999,"rating":4.2,"in_stock":true,"policy_id":"P-B","tags":["wireless","bluetooth","lightweight"]},
+  {"id":"A2","name":"Breeze ANC Headphones","category":"headphones","price_cents":8999,"rating":4.7,"in_stock":true,"policy_id":"P-B","tags":["wireless","bluetooth","noise cancelling"]},
+  {"id":"A3","name":"Orbit ANC Headphones","category":"headphones","price_cents":6999,"rating":4.6,"in_stock":true,"policy_id":"P-O","tags":["wireless","bluetooth","noise cancelling"]},
+  {"id":"A4","name":"Orbit Studio Headphones","category":"headphones","price_cents":4999,"rating":4.4,"in_stock":false,"policy_id":"P-O","tags":["wired","studio"]},
+  {"id":"B1","name":"Desk Mini Keyboard","category":"keyboard","price_cents":2999,"rating":4.1,"in_stock":true,"policy_id":"P-D","tags":["wired","compact"]},
+  {"id":"B2","name":"Desk Mechanical Keyboard","category":"keyboard","price_cents":6499,"rating":4.5,"in_stock":true,"policy_id":"P-D","tags":["mechanical","wired"]},
+  {"id":"B3","name":"Orbit Wireless Keyboard","category":"keyboard","price_cents":4599,"rating":4.3,"in_stock":true,"policy_id":"P-O","tags":["wireless","compact"]},
+  {"id":"C1","name":"Desk 27-inch Monitor","category":"monitor","price_cents":19999,"rating":4.4,"in_stock":true,"policy_id":"P-D","tags":["27 inch","1080p"]},
+  {"id":"C2","name":"Orbit 24-inch Monitor","category":"monitor","price_cents":12999,"rating":4.2,"in_stock":true,"policy_id":"P-O","tags":["24 inch","1080p"]}
+]

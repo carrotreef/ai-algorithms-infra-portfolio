@@ -1,0 +1,30 @@
+{
+  "dataset": "sklearn digits; simulated 2x2 pixel defects",
+  "seed": 42,
+  "train_normal_sources": 1078,
+  "valid_normal_sources": 359,
+  "test_normal_sources": 360,
+  "test_synthetic_defects": 337,
+  "no_op_edits_excluded": 23,
+  "positive_counts_by_kind": {
+    "0": 99,
+    "1": 123,
+    "2": 115
+  },
+  "metrics": {
+    "global": {
+      "auroc": 0.8823854269699968,
+      "average_precision": 0.8957097099459869,
+      "f1_at_valid_clean_q95": 0.7521663778162911,
+      "normal_test_false_positive_rate": 0.06388888888888888,
+      "threshold": 1.6232505957285561
+    },
+    "local": {
+      "auroc": 0.7881099571381471,
+      "average_precision": 0.7957007016126263,
+      "f1_at_valid_clean_q95": 0.5634920634920635,
+      "normal_test_false_positive_rate": 0.06944444444444445,
+      "threshold": 0.4866736731218696
+    }
+  }
+}

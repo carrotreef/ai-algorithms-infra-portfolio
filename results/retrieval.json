@@ -1,0 +1,22 @@
+{
+  "dataset": "authored synthetic corpus",
+  "documents": 16,
+  "queries": 18,
+  "metrics": {
+    "word": {
+      "recall@5": 0.888889,
+      "mrr@5": 0.805556,
+      "ndcg@5": 0.827377
+    },
+    "char_wb": {
+      "recall@5": 1.0,
+      "mrr@5": 1.0,
+      "ndcg@5": 1.0
+    },
+    "hybrid": {
+      "recall@5": 0.972222,
+      "mrr@5": 0.921296,
+      "ndcg@5": 0.931337
+    }
+  }
+}

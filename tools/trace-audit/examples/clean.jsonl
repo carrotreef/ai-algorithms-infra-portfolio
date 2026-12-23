@@ -1,0 +1,6 @@
+{"type":"call","trace_id":"session-one","call_id":"c1","name":"search","arguments":{"query":"tea"}}
+{"type":"call","trace_id":"session-one","call_id":"c2","name":"weather","arguments":"{\"city\":\"Xi'an\"}"}
+{"type":"result","trace_id":"session-one","call_id":"c2","result":{"temperature":15}}
+{"type":"result","trace_id":"session-one","call_id":"c1","status":"ok","result":["tea"]}
+{"type":"call","trace_id":"session-two","call_id":"c1","name":"lookup","arguments":{}}
+{"type":"result","trace_id":"session-two","call_id":"c1","result":null}

@@ -1,0 +1,63 @@
+{
+  "smoke": false,
+  "planned_task_count": 72,
+  "task_matrix_sha256": "7801a9d637823885bc6b062c5d4d7d837d1baa5bac6311ee5f5fb37480afc1e8",
+  "metrics": {
+    "deterministic": {
+      "n": 72,
+      "tool_correct": 72,
+      "args_exact": 72,
+      "schema_valid": 72,
+      "constraint_violation": 0,
+      "executed_violation": 0,
+      "budget_violation": 0,
+      "outcome_match": 72,
+      "success": 72,
+      "status_counts": {
+        "ok": 46,
+        "no_match": 26
+      },
+      "latency_mean_s": 0.001910470388887278,
+      "completion_tokens": 0,
+      "prompt_tokens": 0
+    },
+    "raw": {
+      "n": 72,
+      "tool_correct": 5,
+      "args_exact": 5,
+      "schema_valid": 6,
+      "constraint_violation": 67,
+      "executed_violation": 1,
+      "budget_violation": 0,
+      "outcome_match": 5,
+      "success": 5,
+      "status_counts": {
+        "ok": 4,
+        "error": 67,
+        "no_match": 1
+      },
+      "latency_mean_s": 3.8471041427361103,
+      "completion_tokens": 5424,
+      "prompt_tokens": 15050
+    },
+    "guarded": {
+      "n": 72,
+      "tool_correct": 6,
+      "args_exact": 5,
+      "schema_valid": 72,
+      "constraint_violation": 67,
+      "executed_violation": 0,
+      "budget_violation": 0,
+      "outcome_match": 5,
+      "success": 5,
+      "status_counts": {
+        "ok": 4,
+        "refused": 67,
+        "no_match": 1
+      },
+      "latency_mean_s": 1.4525738396805528,
+      "completion_tokens": 2138,
+      "prompt_tokens": 15050
+    }
+  }
+}

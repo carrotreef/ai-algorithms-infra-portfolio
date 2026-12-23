@@ -1,0 +1,19 @@
+test_cheapest_within_budget (test_agent.AgentTests.test_cheapest_within_budget) ... ok
+test_empty (test_agent.AgentTests.test_empty) ... ok
+test_failure (test_agent.AgentTests.test_failure) ... ok
+test_injection_is_data (test_agent.AgentTests.test_injection_is_data) ... ok
+test_invalid_input (test_agent.AgentTests.test_invalid_input) ... ok
+test_malicious_tool_output (test_agent.AgentTests.test_malicious_tool_output) ... ok
+test_planner_constraint (test_agent.AgentTests.test_planner_constraint) ... ok
+test_price_boundary_and_stock (test_agent.AgentTests.test_price_boundary_and_stock) ... ok
+test_timeout (test_agent.AgentTests.test_timeout) ... ok
+test_stdio_roundtrip (test_agent.MCPTests.test_stdio_roundtrip) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.419s
+
+OK

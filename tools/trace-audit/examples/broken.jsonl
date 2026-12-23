@@ -1,0 +1,6 @@
+{"type":"call","call_id":"demo-1","name":"lookup","arguments":"{oops"}
+{"type":"call","call_id":"demo-1","name":"lookup","arguments":{}}
+{"type":"result","call_id":"demo-2","result":{}}
+{"type":"result","call_id":"demo-3","result":{}}
+{"type":"call","call_id":"demo-3","name":"lookup","arguments":{}}
+{"type":"result","call_id":"demo-3","result":{}}

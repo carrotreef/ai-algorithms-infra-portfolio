@@ -1,0 +1,3 @@
+build/
+ring_allreduce
+*.o

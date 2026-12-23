@@ -1,0 +1,1 @@
+PASS 25 oracle cases; every rank exactly equals reference sum
