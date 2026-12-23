@@ -38,7 +38,9 @@ references and calibration, four-view CLIP features took 42.75 s versus
 20.93 s for one-pass DINO. Reusing DINO features, matching took 0.053 s
 aligned versus 1.365 s anywhere. These are batch experiment timings.
 
-## Reproduce
+## Reproduce (historical DINO experiment; downloading is gated)
+
+The exact historical third-party DINO ONNX conversion at revision `8b1f705a3a7f6f062f6bdd21986c1583d3ef105d` did not expose a license in the reviewed model card. The upstream DINO model is Apache-2.0, but that alone does not verify this conversion. Automatic fetching of the conversion is disabled. Do not download/reuse it until permission is independently established; the hash in `assets.sha256` is provenance, not permission. A separately authorized matching artifact may be placed at `.local/dino.onnx`; do not set the verification variable merely to bypass the guard. Alternatively, convert verified official Apache-2.0 DINOv2 weights locally using approved tooling/terms and document a fresh artifact hash and fresh experiment; such a replacement is not an exact reproduction of the saved results and has not been tested. Do not use this subproject for commercial demonstrations or deployment on MVTec data without separate permission. Existing numerical results are preserved as historical records, not a license to the data or weights.
 
 Linux, Python 3.12, GNU tar, curl, sha256sum. From the repository root:
 
@@ -48,7 +50,8 @@ python -m venv .local/venv
 source .local/venv/bin/activate
 pip install -r ../vlm-alignment/requirements.txt scipy==1.17.0
 export OPENBLAS_NUM_THREADS=1
-bash fetch.sh
+## Only after independent permission verification of the exact conversion and noncommercial data use:
+MVTEC_NONCOMMERCIAL_CONFIRMED=yes DINO_ONNX_LICENSE_VERIFIED=yes bash fetch.sh
 python -m unittest -v
 python evaluate.py --smoke
 python evaluate.py
@@ -92,7 +95,7 @@ writes [results.json](results.json). Timing and floating-point ties can vary.
 
 ## Sources and use
 
-Noncommercial research only. Paul Bergmann et al., *MVTec AD — A
+Noncommercial research only. Before using this dataset for a business purpose or commercial-facing demonstration, obtain separate permission from MVTec. Public visibility or this repository's MIT code license does not confer such a right. Paul Bergmann et al., *MVTec AD — A
 Comprehensive Real-World Dataset for Unsupervised Anomaly Detection*,
 CVPR 2019. [MVTec Software GmbH](https://www.mvtec.com/research-teaching/datasets/mvtec-ad)
 provides [category archives](https://www.mvtec.com/company/research/datasets/mvtec-ad/downloads)
@@ -101,7 +104,7 @@ Resizing and cropping happen locally. No images, masks, embeddings or
 weights are distributed. Repository code licensing does not relicense inputs.
 
 - [DINOv2-S/14](https://huggingface.co/facebook/dinov2-small) (Apache 2.0 upstream),
-  [ONNX conversion](https://huggingface.co/onnx-community/dinov2-small).
+  [historical ONNX conversion](https://huggingface.co/onnx-community/dinov2-small), conversion-specific license not independently verified; do not fetch automatically.
 - [OpenAI CLIP](https://github.com/openai/CLIP/blob/main/LICENSE) (MIT upstream),
   [Xenova ViT-B/32 quantized ONNX](https://huggingface.co/Xenova/clip-vit-base-patch32).
-  Both conversion revisions are pinned in [fetch.sh](fetch.sh). The CLIP file was reused from a hash-verified local cache; fresh download through this new script was not independently tested.
+  The CLIP revision remains pinned in [fetch.sh](fetch.sh); the historical DINO conversion revision is recorded above and its digest is preserved in `assets.sha256`. The CLIP file was reused from a hash-verified local cache; fresh download through this new script was not independently tested.

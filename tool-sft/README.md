@@ -41,9 +41,9 @@ python run.py rule runs/dev-rule
 
 ## 离线交接
 
-- 原创合成 JSONL 数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供，署名为本仓库 tool-sft。模型使用 [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) 的 Apache-2.0 许可，保留原 LICENSE、模型卡和适用声明。此目录不含模型或第三方 wheel。
-- 在获准联网的校外同平台机器准备 bundle。放入本目录为 tool-sft，另备 model、wheels。选择并记录审核过的模型完整提交 SHA 到 REVISION，按该提交取完整 safetensors 分片和索引（若有）、config.json、generation_config.json、tokenizer.json、tokenizer_config.json、vocab.json、merges.txt、特殊 token 文件与许可证。不得混用不同提交。
-- 校外从 bundle 根目录准备 wheel，并把实际解析的 CUDA 传递依赖一并锁定。GPU 依赖为候选，须校外试装，核对 Python ABI、Linux 架构与驱动兼容性。校内禁止外网下载，不修改已有 conda。
+- 原创合成 JSONL 数据按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供，署名为本仓库 tool-sft contributors（仅限有权授权的原创合成数据；不覆盖第三方输入、模型、模型输出或依赖）。模型使用 [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) 的 Apache-2.0 许可，保留原 LICENSE、模型卡和适用声明。此目录不含模型或第三方 wheel。
+- 在获准联网的独立同平台工作环境准备 bundle。放入本目录为 tool-sft，另备 model、wheels。选择并记录审核过的模型完整提交 SHA 到 REVISION，按该提交取完整 safetensors 分片和索引（若有）、config.json、generation_config.json、tokenizer.json、tokenizer_config.json、vocab.json、merges.txt、特殊 token 文件与许可证。不得混用不同提交。
+- 在获准联网的环境从 bundle 根目录准备 wheel，并把实际解析的 CUDA 传递依赖一并锁定。GPU 依赖为候选，须在获授权的隔离环境试装，核对 Python ABI、Linux 架构与驱动兼容性。目标离线环境不应发起外网下载，不修改已有 conda。
 
 ```bash
 python3.12 -m venv ../stage-sft
@@ -56,7 +56,7 @@ pip freeze > gpu.lock
 find tool-sft model wheels REVISION gpu.lock -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
 ```
 
-校内只在独立工作路径验包。核对由交接方另传的 SHA256SUMS 摘要，留存版本和训练日志。以下安装与 CPU 检查均不分配 GPU。
+目标离线环境只在独立工作路径验包。核对由交接方另传的 SHA256SUMS 摘要，留存版本和训练日志。以下安装与 CPU 检查均不分配 GPU。
 
 ```bash
 sha256sum -c SHA256SUMS
@@ -83,6 +83,6 @@ python run.py final runs/test --model ../model --adapter runs/dev/adapter --devi
 
 ## Real pretrained CPU pilot (2026-12-22)
 
-On AOC, the pinned Apache-2.0 Qwen2.5-1.5B-Instruct checkpoint completed one genuine LoRA update (loss 0.003342; 1,089,536 trainable adapter parameters; 56 finite, nonzero LoRA B matrices). Rule, base and adapted outputs each passed one development example. This is a pipeline smoke test, not a held-out performance result. Three unit tests and a tiny random-model resume equivalence check passed. The held-out 432-example evaluation and GPU training remain pending.
+In a local CPU environment, the pinned Apache-2.0 Qwen2.5-1.5B-Instruct checkpoint completed one genuine LoRA update (loss 0.003342; 1,089,536 trainable adapter parameters; 56 finite, nonzero LoRA B matrices). Rule, base and adapted outputs each passed one development example. This is a pipeline smoke test, not a held-out performance result. Three unit tests and a tiny random-model resume equivalence check passed. The held-out 432-example evaluation and GPU training remain pending.
 
-See [offline handoff](HANDOFF.md), [CPU evidence](evidence/aoc/pilot/), and [pinned Linux dependencies](linux310.lock). The 6.2 GB model/wheel bundle and weights are not in this repository.
+See [offline handoff](HANDOFF.md), [CPU evidence](evidence/local-cpu/pilot/), and [pinned Linux dependencies](linux310.lock). The 6.2 GB model/wheel bundle and weights are not in this repository and must not be publicly redistributed without verifying all applicable terms (including NVIDIA CUDA EULA and third-party notices).

@@ -4,7 +4,7 @@ A personal engineering lab for learning ML systems, vision-language models and l
 
 AI-assisted experiments with runnable code, versioned results and reproducibility notes. The measured results below describe the stated test settings, not production performance or prior research achievements. No private research code, datasets or external inference API is needed for the verified default runs.
 
-[Project index](#project-index--项目索引) · [Quick checks](#offline-checks) · [Research roadmap](ROADMAP.md) · [License](LICENSE)
+[Project index](#project-index--项目索引) · [Quick checks](#offline-checks) · [Research roadmap](ROADMAP.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Project index / 项目索引
 
@@ -135,4 +135,4 @@ Uses the digit images bundled in [scikit-learn load_digits](https://scikit-learn
 
 Local patch scores have lower AUROC than the global baseline, so this experiment does not support claiming patch superiority. These are synthetic edit results on 8×8 digit images, not real manufacturing defects, not independent physical-object splits, not a state-of-the-art system. Real industrial generalization would require appropriately licensed data and held-out objects/categories plus pixel-level labels if evaluating localization.
 
-The [JSON files in results](results/anomaly.json) record the actual run (seed 42). Values may vary slightly with numerical libraries. The MIT license covers original code and authored examples, not externally supplied data or dependencies; those retain their own terms.
+The [JSON files in results](results/anomaly.json) record the actual run (seed 42). Values may vary slightly with numerical libraries. The MIT license covers only original AI-assisted code and examples that the respective contributors have authority to license. It does not relicense externally supplied code, datasets, model weights, benchmark-derived assets, or dependencies. See [third-party notices](THIRD_PARTY_NOTICES.md); the industrial dataset has noncommercial restrictions and its historical DINO ONNX conversion is not automatically fetched.

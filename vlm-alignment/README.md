@@ -6,7 +6,7 @@ A reproducible CPU inference experiment with actual pretrained OpenAI CLIP ViT-B
 
 - Model: [Xenova/clip-vit-base-patch32](https://huggingface.co/Xenova/clip-vit-base-patch32), MIT model-card license, pinned revision `6b7c523703ae26e39be4b03774966f8571c7f523`, both quantized text and vision ONNX graphs; base [OpenAI CLIP](https://github.com/openai/CLIP). Hashes of the fetched artifacts in `model.sha256`.
 - [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist), official test split, MIT; fixed upstream commit `b2617bb6d3ffa2e429640350f613e3291e10b141`. Verify the publisher's MD5 for compressed IDX files before decoding.
-- [scikit-learn load_digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html), loaded through its installed package; 1,797 grayscale 8×8 digits.
+- [scikit-learn load_digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html), loaded through its installed package; 1,797 grayscale 8×8 digits. Source: Alpaydin, E. & Kaynak, C. (1998), [Optical Recognition of Handwritten Digits](https://doi.org/10.24432/C50P49), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The experiment uses the scikit-learn bundled subset; the image files are not redistributed.
 - No images, model weights, or environment are included in this source-only repository. The scripts download them locally. External assets retain their original terms.
 - Python 3.12, dependency versions pinned in requirements.txt. GPU not required. No cloud inference or external API.
 
