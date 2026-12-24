@@ -1,8 +1,16 @@
-# AI Algorithms & Infrastructure | AI 算法与基础设施
+# AI Engineering Experiments | AI 工程实验记录
 
-A personal engineering lab for learning ML systems, vision-language models and local LLM agents.
+A collection of reproducible experiments in ML systems, vision-language models, and local agents.
 
-AI-assisted experiments with runnable code, versioned results and reproducibility notes. The measured results below describe the stated test settings, not production performance or prior research achievements. No private research code, datasets or external inference API is needed for the verified default runs.
+## Standalone developer tools
+
+The following tools now have independent repositories, installation instructions, and regression suites:
+
+- [Agent Tool Eval](https://github.com/carrotreef/agent-tool-eval) — tool-call regression evaluation, stability and CI gates.
+- [ML Eval Audit](https://github.com/carrotreef/ml-eval-audit) — grouped validation, OOF checks, and prediction contracts.
+- [Vision Anomaly Eval](https://github.com/carrotreef/vision-anomaly-eval) — image and pixel metrics, calibration and AUPRO.
+
+The original experiments below remain available for reproducibility and historical references. AI-assisted development, exact test settings, measured results and third-party notices are documented in the project directories.
 
 [Project index](#project-index--项目索引) · [Quick checks](#offline-checks) · [Research roadmap](ROADMAP.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
